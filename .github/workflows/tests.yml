@@ -1,0 +1,22 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Compile all modules
+        run: python -m py_compile app.py deepfake_detector.py predict_cli.py features.py
+      - name: Run unit tests
+        # tests/test_model.py skips itself when TensorFlow is not installed
+        run: python -m pytest -q
