@@ -1,4 +1,4 @@
-# 🕵️ Deepfake Video Detector
+# 🕵️ Blink Deepfake Detector
 
 **Spot deepfake videos by looking where generators often slip: the eyes.** A two-stream depthwise separable CNN reads both eye regions, an Eye Aspect Ratio (EAR) branch tracks blinking, and a Streamlit app and CLI turn it into a per-frame and per-video verdict.
 
