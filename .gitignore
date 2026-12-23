@@ -1,11 +1,23 @@
+# Datasets and media
 Faceforensics*
 *.mp4
 *.avi
 *.mov
 *.mkv
-.DS_Store
-__pycache__/
+
+# Model weights, landmark files and feature caches (download / generate locally)
 *.h5
 *.keras
-processed_data.pkl
+*.pkl
 shape_predictor_68_face_landmarks.dat
+*.dat.bz2
+
+# Python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+
+.DS_Store
