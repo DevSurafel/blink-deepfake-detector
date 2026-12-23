@@ -6,7 +6,7 @@
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-dlib-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
-[![tests](https://github.com/DevSurafel/DEEPFAKE-DETECTOR/actions/workflows/tests.yml/badge.svg)](https://github.com/DevSurafel/DEEPFAKE-DETECTOR/actions/workflows/tests.yml)
+[![tests](https://github.com/DevSurafel/blink-deepfake-detector/actions/workflows/tests.yml/badge.svg)](https://github.com/DevSurafel/blink-deepfake-detector/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
@@ -74,8 +74,8 @@ EAR stays roughly constant while the eye is open and drops toward zero during a 
 ## Setup
 
 ```bash
-git clone https://github.com/DevSurafel/DEEPFAKE-DETECTOR.git
-cd DEEPFAKE-DETECTOR
+git clone https://github.com/DevSurafel/blink-deepfake-detector.git
+cd blink-deepfake-detector
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
