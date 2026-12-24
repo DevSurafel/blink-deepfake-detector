@@ -209,4 +209,4 @@ With only the dev requirements installed, the model tests skip themselves. Insta
 ## Author
 
 **Surafel Diriba**
-[GitHub](https://github.com/DevSurafel) · [Portfolio](https://devsurafel.github.io)
+[GitHub](https://github.com/DevSurafel) · [Portfolio](https://devsurafel.github.io/?utm_source=blink-deepfake-detector)
